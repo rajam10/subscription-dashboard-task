@@ -46,11 +46,10 @@ A full-stack SaaS subscription management system with JWT authentication, role-b
 - MongoDB (local or Atlas)
 
 ### Backend Setup
-``` See the Readme file in the backend directory for the setup instructions
-```
+- See the Readme file in the backend directory for the setup instructions
+
 ### Frontend Setup
-``` See the Readme file in the frontend directory for the setup instructions
-```
+- See the Readme file in the frontend directory for the setup instructions
 
 ### Contact Info
 ``` 
