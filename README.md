@@ -51,3 +51,10 @@ A full-stack SaaS subscription management system with JWT authentication, role-b
 ### Frontend Setup
 ``` See the Readme file in the frontend directory for the setup instructions
 ```
+
+### Contact Info
+``` 
+Name: Rajabalan M
+Mobile number: +91 7868812415
+Email: rajabalan6300@gmail.com
+```

@@ -48,8 +48,8 @@ const Plans = () => {
     <div className="px-4 sm:px-6 lg:px-8">
       <div className="sm:flex sm:items-center">
         <div className="sm:flex-auto">
-          <h1 className="text-3xl font-semibold text-gray-900">Choose Your Plan</h1>
-          <p className="mt-2 text-sm text-gray-700">
+          <h1 className="text-3xl font-semibold text-gray-900 dark:text-gray-100">Choose Your Plan</h1>
+          <p className="mt-2 text-sm text-gray-700 dark:text-gray-300">
             Select the perfect plan for your needs
           </p>
         </div>
@@ -59,15 +59,15 @@ const Plans = () => {
         {plans.map((plan) => (
           <div
             key={plan._id}
-            className="bg-white overflow-hidden shadow rounded-lg divide-y divide-gray-200 flex flex-col justify-between"
+            className="bg-white overflow-hidden shadow rounded-lg divide-y divide-gray-200 flex flex-col justify-between dark:bg-gray-800 dark:divide-gray-700"
           >
             <div className="px-4 py-5 sm:p-6">
-              <h3 className="text-lg font-medium text-gray-900">{plan.name}</h3>
+              <h3 className="text-lg font-medium text-gray-900 dark:text-gray-100">{plan.name}</h3>
               <div className="mt-2 flex items-baseline">
-                <span className="text-4xl font-extrabold text-gray-900">
+                <span className="text-4xl font-extrabold text-gray-900 dark:text-gray-100">
                   ${plan.price}
                 </span>
-                <span className="ml-1 text-xl text-gray-500">
+                <span className="ml-1 text-xl text-gray-500 dark:text-gray-400">
                   /{plan.duration} days
                 </span>
               </div>
@@ -87,7 +87,7 @@ const Plans = () => {
                         d="M5 13l4 4L19 7"
                       />
                     </svg>
-                    <span className="ml-3 text-sm text-gray-700">{feature}</span>
+                    <span className="ml-3 text-sm text-gray-700 dark:text-gray-300">{feature}</span>
                   </li>
                 ))}
               </ul>
@@ -96,7 +96,7 @@ const Plans = () => {
               <button
                 onClick={() => handleSubscribe(plan._id)}
                 disabled={subscribing === plan._id}
-                className="w-full inline-flex justify-center items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700 disabled:opacity-50"
+                className="w-full inline-flex justify-center items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700 disabled:opacity-50 dark:bg-indigo-700 dark:hover:bg-indigo-800"
               >
                 {subscribing === plan._id ? 'Subscribing...' : 'Subscribe'}
               </button>
